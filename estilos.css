@@ -1,0 +1,52 @@
+body {
+    background-color: rgba(9, 237, 127, 0.546);
+}
+
+h1 {
+    color:black;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+}
+
+h2 {
+    color: black;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;  
+}
+
+h3 {
+    color: black;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;  
+}
+
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+div {
+    text-align: center;
+}   
+a {
+    color: black;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;  
+    text-align: center;
+
+}
+.nombre1 {
+    color: black;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;  
+    text-align: center;
+}
+.iniciales1 {
+    color: rgb(5, 13, 129);
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;  
+    text-align: center;
+}
